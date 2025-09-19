@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="00c1f6c683803210d2145f45feaad3aa" label="Wish List" max_length="40" name="x_1128155_wish_lis_wish_list" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Event name" max_length="40" name="event_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Date time" max_length="40" name="date_time" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="100" name="description" type="string"/>
+    </element>
+</database>
